@@ -1,2 +1,5 @@
 source_id,sha256,bytes,captured_at,capture_mode
 fr-public-inspection,48dc25b353cecf9c2699c1ede20a59df300be9f153ef8fff19861d6a0bd0e3ba,234059,2026-12-23T02:38:57Z,live
+fr-public-inspection,5b37f95933e9d87bb8d6ba288adc013658cec5bd63decf267e9b9b6e1701913f,234060,2026-12-23T06:20:59Z,live
+us-data-security-doj,d14166fe65721685c115900b3e162df9586be2501945a3b72574807fb2e1c3c4,101698,2026-12-23T06:21:50Z,live
+tw-drug-resilience-ey,6caa2457b6b795eeba48d91cd61513a9cb2646bec978f6ab9dcf8f8e125753a4,86231,2026-12-23T06:23:01Z,live
