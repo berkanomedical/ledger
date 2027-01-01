@@ -1,3 +1,6 @@
 source_id,sha256,bytes,captured_at,capture_mode
 fr-public-inspection,5b2b9936ffff6bfe3b8f9cbf13daeab7ec4dad0a185cfcb46dfa39f2db8aba59,73346,2027-01-01T03:52:01Z,live
 omb-memoranda,259beceedb8843bcc689b35c8b5b13352cd4be64fc2ef70f1154adc6d7bd27df,286393,2027-01-01T03:52:21Z,live
+fr-public-inspection,bbc58705575fb039ef47b1b68fd37898a6aa0a4e7ba0789af2935b5bbbe93ebc,73346,2027-01-01T07:22:57Z,live
+us-data-security-doj,4194d8f40234228d11aca6a767dee5c0a30819e9dc14798fbc270e47fbefc67e,101694,2027-01-01T07:23:47Z,live
+tw-drug-resilience-ey,00320bbd22313231ed8a5cad720a6730ec74a6afacba759ae1bcaf7a45f0a142,86231,2027-01-01T07:24:46Z,live
